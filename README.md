@@ -1,0 +1,1 @@
+# https-github.com-browserless-cursor-mcp-plugin-issues-8-issue-6942869034
